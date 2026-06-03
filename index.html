@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="picdp.webp">
+  <title>Admin Dashboard</title>
+</head>
+
+<body class="bg-gray-100">
+
+<div class="flex min-h-screen">
+
+  <!-- Mobile Overlay -->
+  <div id="overlay"
+       class="fixed inset-0 bg-black bg-opacity-50 hidden md:hidden z-40">
+  </div>
+
+  <!-- Sidebar -->
+  <aside id="sidebar"
+    class="fixed md:static top-0 left-0 h-screen w-64 bg-gray-900 text-white z-50
+           transform -translate-x-full md:translate-x-0 transition-transform duration-300">
+
+    <div class="p-6 text-2xl font-bold border-b border-gray-700">
+      My Store
+    </div>
+
+    <nav class="p-4">
+      <ul class="space-y-2">
+
+        <li><a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-blue-600">📊 Dashboard</a></li>
+        <li><a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-blue-600">📦 Orders</a></li>
+        <li><a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-blue-600">🛍 Products</a></li>
+        <li><a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-blue-600">👥 Customers</a></li>
+        <li><a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-blue-600">📈 Reports</a></li>
+        <li><a href="#" class="flex items-center gap-3 p-3 rounded-lg hover:bg-blue-600">⚙ Settings</a></li>
+
+      </ul>
+    </nav>
+
+  </aside>
+
+  <!-- Main Content -->
+  <div class="flex-1 flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="w-full bg-white shadow px-4 md:px-6 py-4">
+
+      <div class="flex justify-between items-center">
+
+        <!-- Left Side -->
+        <div class="flex items-center gap-4">
+
+          <!-- Mobile Menu Button -->
+          <button id="menuBtn" class="md:hidden text-2xl">
+            ☰
+          </button>
+
+          <h1 class="text-xl md:text-2xl font-bold">
+            Admin Dashboard
+          </h1>
+
+        </div>
+
+        <!-- Right Side -->
+        <div class="flex items-center gap-3 md:gap-5">
+
+          <!-- Search -->
+          <input
+            type="text"
+            placeholder="Search..."
+            class="hidden lg:block border rounded-lg px-4 py-2">
+
+          <!-- Cart -->
+          <button class="text-xl md:text-2xl">
+            🛒
+          </button>
+
+          <!-- Notification -->
+          <button class="text-xl md:text-2xl">
+            🔔
+          </button>
+
+          <!-- Profile -->
+          <img
+            src="https://i.pravatar.cc/40"
+            class="w-8 h-8 md:w-10 md:h-10 rounded-full">
+
+        </div>
+
+      </div>
+
+    </nav>
+    <!-- Page Header -->
+<div class="p-4 md:p-6 flex flex-col  md:flex-row md:items-center md:justify-between gap-3 ">
+
+  <!-- Left Side -->
+  <div >
+   
+    <p class="text-gray-500 mt-1">
+      Manage your store effectively
+    </p>
+  </div>
+
+  <!-- Right Side Buttons -->
+  <div class="flex gap-2">
+
+    <!-- Add Product Button -->
+    <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg shadow">
+      + Add Product
+    </button>
+
+    <!-- Generate Report Button -->
+    <button class="bg-gray-800 hover:bg-gray-900 text-white px-4 py-2 rounded-lg shadow">
+      Generate Report
+    </button>
+
+  </div>
+
+</div>
+<!-- Overview Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 px-4 md:gap-6 mb-6">
+
+  <!-- Card 1 -->
+  <div class="bg-white p-4 md:p-5 rounded-xl shadow hover:shadow-md transition">
+    <div class="flex items-center gap-3 md:gap-4">
+      <div class="text-2xl md:text-3xl">📦</div>
+      <div>
+        <p class="text-gray-500 text-xs md:text-sm">Total Orders</p>
+        <h3 class="text-xl md:text-2xl font-bold">1,250</h3>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="bg-white p-4 md:p-5 rounded-xl shadow hover:shadow-md transition">
+    <div class="flex items-center gap-3 md:gap-4">
+      <div class="text-2xl md:text-3xl">💰</div>
+      <div>
+        <p class="text-gray-500 text-xs md:text-sm">Total Revenue</p>
+        <h3 class="text-xl md:text-2xl font-bold">$45,800</h3>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="bg-white p-2  md:p-5 rounded-xl shadow hover:shadow-md transition">
+    <div class="flex items-center gap-3 md:gap-4">
+      <div class="text-2xl md:text-3xl">👥</div>
+      <div>
+        <p class="text-gray-500 text-xs md:text-sm">New Customers</p>
+        <h3 class="text-xl md:text-2xl font-bold">320</h3>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="bg-white p-4 md:p-5 rounded-xl shadow hover:shadow-md transition">
+    <div class="flex items-center gap-3 md:gap-4">
+      <div class="text-2xl md:text-3xl">📊</div>
+      <div>
+        <p class="text-gray-500 text-xs md:text-sm">Products in Stock</p>
+        <h3 class="text-xl md:text-2xl font-bold">860</h3>
+      </div>
+    </div>
+  </div>
+
+</div>
+<div class="bg-white p-4 md:p-6 rounded-xl shadow mb-6 overflow-x-auto">
+
+  <h2 class="text-lg md:text-xl font-bold mb-4">Recent Orders</h2>
+
+  <table class="w-full min-w-[600px] text-left">
+
+    <thead>
+      <tr class="border-b text-gray-600">
+        <th class="py-2">Order ID</th>
+        <th>Customer</th>
+        <th>Product</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr class="border-b hover:bg-gray-50">
+        <td class="py-3">#1001</td>
+
+        <!-- Customer with profile -->
+        <td class="flex items-center gap-2 py-3">
+          <img src="hero5.jpg"
+               class="w-8 h-8 rounded-full">
+          Ali Khan
+        </td>
+
+        <td>iPhone 15</td>
+        <td>2026-06-01</td>
+      </tr>
+
+      <tr class="border-b hover:bg-gray-50">
+        <td class="py-3">#1002</td>
+
+        <td class="flex items-center gap-2 py-3">
+          <img src="f1.jpg"
+               class="w-8 h-8 rounded-full">
+          Sara Ahmed
+        </td>
+
+        <td>MacBook Air</td>
+        <td>2026-06-02</td>
+      </tr>
+
+    </tbody>
+
+  </table>
+</div>
+<div class="mb-6">
+
+  <h2 class="text-lg md:text-xl font-bold mb-4">Products</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+    <!-- Product 1 -->
+    <div class="bg-white rounded-xl shadow hover:shadow-md transition p-4">
+
+      <img src="i2.webp"
+           class="w-full h-40 object-cover rounded-lg mb-3">
+
+      <h3 class="font-semibold text-lg">iPhone 15 Pro</h3>
+
+      <p class="text-gray-600">$999</p>
+
+      <span class="inline-block mt-2 px-2 py-1 text-xs rounded bg-green-100 text-green-700">
+        In Stock
+      </span>
+
+    </div>
+
+    <!-- Product 2 -->
+    <div class="bg-white rounded-xl shadow hover:shadow-md transition p-4">
+
+      <img src="mac.jpg"
+           class="w-full h-40 object-cover rounded-lg mb-3">
+
+      <h3 class="font-semibold text-lg">MacBook Air M2</h3>
+
+      <p class="text-gray-600">$1200</p>
+
+      <span class="inline-block mt-2 px-2 py-1 text-xs rounded bg-red-100 text-red-700">
+        Out of Stock
+      </span>
+
+    </div>
+
+    <!-- Product 3 -->
+    <div class="bg-white rounded-xl shadow hover:shadow-md transition p-4">
+
+      <img src="images.jpg"
+           class="w-full h-40 object-cover rounded-lg mb-3">
+
+      <h3 class="font-semibold text-lg">AirPods Pro</h3>
+
+      <p class="text-gray-600">$249</p>
+
+      <span class="inline-block mt-2 px-2 py-1 text-xs rounded bg-green-100 text-green-700">
+        In Stock
+      </span>
+
+    </div>
+
+  </div>
+</div>
+
+   
+
+    <!-- Footer -->
+    <!-- Footer -->
+    <footer class="bg-white text-center p-4 mt-auto border-t">
+      Built with Tailwind CSS – My Store Name
+    </footer>
+
+  </div>
+
+</div>
+
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const sidebar = document.getElementById("sidebar");
+  const overlay = document.getElementById("overlay");
+
+  menuBtn.addEventListener("click", () => {
+    sidebar.classList.toggle("-translate-x-full");
+    overlay.classList.toggle("hidden");
+  });
+
+  overlay.addEventListener("click", () => {
+    sidebar.classList.add("-translate-x-full");
+    overlay.classList.add("hidden");
+  });
+</script>
+
+</body>
+
+</html>
